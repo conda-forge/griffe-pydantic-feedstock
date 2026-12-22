@@ -1,5 +1,5 @@
 {% set name = "griffe-pydantic" %}
-{% set version = "1.3.2" %}
+{% set version = "1.4.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/griffe_pydantic-{{ version }}.tar.gz
-  sha256: 4d7cddda2d30ef7814cd3d78af854d6fcc14f3f170bd07360babbec62673d4ca
+  sha256: d1967eba081ddd66aa2cd7a47970144e8f8aa4b3ae0036a7baa57f2985a977bb
 
 build:
   noarch: python
